@@ -46,12 +46,12 @@ public class Principal2 {
             System.out.println((i + 1) + " - " + x[i]);
         }
 
-        //Utiliza o Bubblesort
+        //Utiliza o método Bubblesort
         if (tipo == 1) {
             int y[] = x.clone();
             bubblesort(y, n);
         } else {
-            //Utilizao Array Sort
+            //Utiliza o método sort de Array
             int y[] = x.clone();
             sort(y);
         }
